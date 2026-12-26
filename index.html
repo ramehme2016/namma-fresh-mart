@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#176b3a"><meta name="description" content="Fresh vegetables delivered at your doorstep in HSR Layout, Bengaluru.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css"><title>Namma Fresh Mart | Fresh Vegetables</title>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span class="logo">🥬</span><span><b>NAMMA FRESH MART</b><small>Freshness at your doorstep</small></span></a>
+  <button id="installBtn" class="install" hidden>Install App</button>
+</header>
+<section class="hero">
+  <div><p class="eyebrow">HSR LAYOUT • BENGALURU</p><h1>Fresh vegetables.<br><em>Delivered to your door.</em></h1>
+  <p>Choose your daily vegetables and place your order on WhatsApp.</p><a class="primary" href="#shop">Shop vegetables</a></div>
+  <div class="hero-art">🥦🥕🍅</div>
+</section>
+<main id="shop">
+  <div class="section-head"><div><p class="eyebrow">FRESH PICKS</p><h2>Shop vegetables</h2></div><span id="countLabel">0 products</span></div>
+  <input id="search" class="search" type="search" placeholder="Search vegetables..." aria-label="Search vegetables">
+  <div id="categories" class="chips"></div>
+  <div id="products" class="products"></div>
+</main>
+<section class="how"><h2>Simple ordering</h2><div class="steps"><div>🛒<b>Choose</b><small>Add vegetables to your cart</small></div><div>📍<b>Share address</b><small>Enter your delivery details</small></div><div>💬<b>Order on WhatsApp</b><small>We confirm availability and delivery</small></div></div></section>
+<footer><b>NAMMA FRESH MART</b><p>Fresh vegetables • HSR Layout, Bengaluru</p><small>Prices and availability are confirmed when we receive your order.</small></footer>
+<button id="cartFab" class="cart-fab">🛒 Cart <span id="cartCount">0</span></button>
+<div id="cartModal" class="modal" aria-hidden="true"><div class="panel">
+  <div class="panel-head"><h2>Your cart</h2><button id="closeCart" class="close">✕</button></div>
+  <div id="cartItems"></div><div class="total">Estimated total <b id="total">₹0</b></div>
+  <label>Your name<input id="customerName" placeholder="Enter your name"></label>
+  <label>Mobile number<input id="customerPhone" inputmode="tel" placeholder="10-digit mobile number"></label>
+  <label>Delivery address<textarea id="customerAddress" rows="3" placeholder="House / flat, street, HSR Layout"></textarea></label>
+  <label>Delivery preference<select id="deliverySlot"><option>Morning (7 AM – 10 AM)</option><option>Evening (5 PM – 8 PM)</option><option>Confirm with me</option></select></label>
+  <button id="orderBtn" class="primary full">Place order on WhatsApp</button>
+  <small class="hint">No online payment is collected on this website. Confirm payment directly with the store.</small>
+</div></div>
+<script src="app.js"></script>
+</body></html>
